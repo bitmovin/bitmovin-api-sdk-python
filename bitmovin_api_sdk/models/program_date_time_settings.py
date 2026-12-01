@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.program_date_time_placement import ProgramDateTimePlacement
 from bitmovin_api_sdk.models.program_date_time_source import ProgramDateTimeSource
 import pprint
+import re
 import six
 
 

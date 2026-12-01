@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.azure_speech_to_captions_settings import AzureSpeechToCaptionsSettings
 from bitmovin_api_sdk.models.filter import Filter
 import pprint
+import re
 import six
 
 

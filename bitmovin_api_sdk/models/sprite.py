@@ -9,6 +9,7 @@ from bitmovin_api_sdk.models.sprite_jpeg_config import SpriteJpegConfig
 from bitmovin_api_sdk.models.sprite_unit import SpriteUnit
 from bitmovin_api_sdk.models.thumbnail_aspect_mode import ThumbnailAspectMode
 import pprint
+import re
 import six
 
 

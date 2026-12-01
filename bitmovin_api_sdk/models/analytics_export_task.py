@@ -10,6 +10,7 @@ from bitmovin_api_sdk.models.analytics_export_task_output_target import Analytic
 from bitmovin_api_sdk.models.analytics_export_type import AnalyticsExportType
 from bitmovin_api_sdk.models.bitmovin_response import BitmovinResponse
 import pprint
+import re
 import six
 
 

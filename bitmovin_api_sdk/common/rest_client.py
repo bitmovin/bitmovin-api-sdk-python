@@ -10,7 +10,7 @@ class RestClient(object):
     HTTP_HEADERS = {
         'Content-Type': 'application/json',
         'X-Api-Client': 'bitmovin-api-sdk-python',
-        'X-Api-Client-Version': '1.288.0'
+        'X-Api-Client-Version': '1.290.1'
     }
 
     DELETE = 'DELETE'

@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.dash_representation_type import DashRepresentationT
 from bitmovin_api_sdk.models.dash_representation_type_mode import DashRepresentationTypeMode
 from bitmovin_api_sdk.models.dash_segmented_representation import DashSegmentedRepresentation
 import pprint
+import re
 
 
 class DashWebmRepresentation(DashSegmentedRepresentation):

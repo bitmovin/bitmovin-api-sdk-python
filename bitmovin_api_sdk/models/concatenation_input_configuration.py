@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.aspect_mode import AspectMode
 from bitmovin_api_sdk.models.padding_sequence import PaddingSequence
 import pprint
+import re
 import six
 
 

@@ -79,10 +79,12 @@
 <span></span><span class="c1"># coding: utf-8</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">enum</span><span class="w"> </span><span class="kn">import</span> <span class="n">Enum</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">six</span><span class="w"> </span><span class="kn">import</span> <span class="n">string_types</span><span class="p">,</span> <span class="n">iteritems</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.common.poscheck</span><span class="w"> </span><span class="kn">import</span> <span class="n">poscheck_model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.bitmovin_response</span><span class="w"> </span><span class="kn">import</span> <span class="n">BitmovinResponse</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pprint</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">six</span>
 
 
@@ -94,13 +96,17 @@
                  <span class="n">id_</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
                  <span class="n">residual_period_in_seconds</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
                  <span class="n">offset_in_seconds</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+                 <span class="n">cutoff_date_time</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+                 <span class="n">reset_media_sequence</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
                  <span class="n">manifest_ids</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
                  <span class="n">shift_progressive_muxing_start_position</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-        <span class="c1"># type: (string_types, float, float, list[string_types], bool) -&gt; None</span>
+        <span class="c1"># type: (string_types, float, float, datetime, bool, list[string_types], bool) -&gt; None</span>
         <span class="nb">super</span><span class="p">(</span><span class="n">ResetLiveManifestTimeShift</span><span class="p">,</span> <span class="bp">self</span><span class="p">)</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">id_</span><span class="o">=</span><span class="n">id_</span><span class="p">)</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_residual_period_in_seconds</span> <span class="o">=</span> <span class="kc">None</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_offset_in_seconds</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_cutoff_date_time</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_reset_media_sequence</span> <span class="o">=</span> <span class="kc">None</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_manifest_ids</span> <span class="o">=</span> <span class="nb">list</span><span class="p">()</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_shift_progressive_muxing_start_position</span> <span class="o">=</span> <span class="kc">None</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">discriminator</span> <span class="o">=</span> <span class="kc">None</span>
@@ -109,6 +115,10 @@
             <span class="bp">self</span><span class="o">.</span><span class="n">residual_period_in_seconds</span> <span class="o">=</span> <span class="n">residual_period_in_seconds</span>
         <span class="k">if</span> <span class="n">offset_in_seconds</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">offset_in_seconds</span> <span class="o">=</span> <span class="n">offset_in_seconds</span>
+        <span class="k">if</span> <span class="n">cutoff_date_time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">cutoff_date_time</span> <span class="o">=</span> <span class="n">cutoff_date_time</span>
+        <span class="k">if</span> <span class="n">reset_media_sequence</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">reset_media_sequence</span> <span class="o">=</span> <span class="n">reset_media_sequence</span>
         <span class="k">if</span> <span class="n">manifest_ids</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">manifest_ids</span> <span class="o">=</span> <span class="n">manifest_ids</span>
         <span class="k">if</span> <span class="n">shift_progressive_muxing_start_position</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
@@ -124,6 +134,8 @@
         <span class="n">types</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
             <span class="s1">'residual_period_in_seconds'</span><span class="p">:</span> <span class="s1">'float'</span><span class="p">,</span>
             <span class="s1">'offset_in_seconds'</span><span class="p">:</span> <span class="s1">'float'</span><span class="p">,</span>
+            <span class="s1">'cutoff_date_time'</span><span class="p">:</span> <span class="s1">'datetime'</span><span class="p">,</span>
+            <span class="s1">'reset_media_sequence'</span><span class="p">:</span> <span class="s1">'bool'</span><span class="p">,</span>
             <span class="s1">'manifest_ids'</span><span class="p">:</span> <span class="s1">'list[string_types]'</span><span class="p">,</span>
             <span class="s1">'shift_progressive_muxing_start_position'</span><span class="p">:</span> <span class="s1">'bool'</span>
         <span class="p">})</span>
@@ -140,6 +152,8 @@
         <span class="n">attributes</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
             <span class="s1">'residual_period_in_seconds'</span><span class="p">:</span> <span class="s1">'residualPeriodInSeconds'</span><span class="p">,</span>
             <span class="s1">'offset_in_seconds'</span><span class="p">:</span> <span class="s1">'offsetInSeconds'</span><span class="p">,</span>
+            <span class="s1">'cutoff_date_time'</span><span class="p">:</span> <span class="s1">'cutoffDateTime'</span><span class="p">,</span>
+            <span class="s1">'reset_media_sequence'</span><span class="p">:</span> <span class="s1">'resetMediaSequence'</span><span class="p">,</span>
             <span class="s1">'manifest_ids'</span><span class="p">:</span> <span class="s1">'manifestIds'</span><span class="p">,</span>
             <span class="s1">'shift_progressive_muxing_start_position'</span><span class="p">:</span> <span class="s1">'shiftProgressiveMuxingStartPosition'</span>
         <span class="p">})</span>
@@ -150,7 +164,7 @@
         <span class="c1"># type: () -&gt; float</span>
 <span class="w">        </span><span class="sd">"""Gets the residual_period_in_seconds of this ResetLiveManifestTimeShift.</span>
 
-<span class="sd">        Specifies how many seconds of content remain in the manifest after older segments are removed. At least one segment is always retained. If neither `residualPeriodInSeconds` nor `offsetInSeconds` is set, all segments except the most recent are removed. For DASH manifests that use SegmentTemplate, the retained duration also includes the value configured for `liveEdgeOffset`. </span>
+<span class="sd">        Specifies how many seconds of content remain in the manifest after older segments are removed. At least one segment is always retained. If none of `residualPeriodInSeconds`, `offsetInSeconds` and `cutoffDateTime` is set, all segments except the most recent are removed. For DASH manifests that use SegmentTemplate, the retained duration also includes the value configured for `liveEdgeOffset`.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
 
 <span class="sd">        :return: The residual_period_in_seconds of this ResetLiveManifestTimeShift.</span>
 <span class="sd">        :rtype: float</span>
@@ -162,7 +176,7 @@
         <span class="c1"># type: (float) -&gt; None</span>
 <span class="w">        </span><span class="sd">"""Sets the residual_period_in_seconds of this ResetLiveManifestTimeShift.</span>
 
-<span class="sd">        Specifies how many seconds of content remain in the manifest after older segments are removed. At least one segment is always retained. If neither `residualPeriodInSeconds` nor `offsetInSeconds` is set, all segments except the most recent are removed. For DASH manifests that use SegmentTemplate, the retained duration also includes the value configured for `liveEdgeOffset`. </span>
+<span class="sd">        Specifies how many seconds of content remain in the manifest after older segments are removed. At least one segment is always retained. If none of `residualPeriodInSeconds`, `offsetInSeconds` and `cutoffDateTime` is set, all segments except the most recent are removed. For DASH manifests that use SegmentTemplate, the retained duration also includes the value configured for `liveEdgeOffset`.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
 
 <span class="sd">        :param residual_period_in_seconds: The residual_period_in_seconds of this ResetLiveManifestTimeShift.</span>
 <span class="sd">        :type: float</span>
@@ -179,7 +193,7 @@
         <span class="c1"># type: () -&gt; float</span>
 <span class="w">        </span><span class="sd">"""Gets the offset_in_seconds of this ResetLiveManifestTimeShift.</span>
 
-<span class="sd">        Specifies an offset, in seconds, from the start of the live event. All segments before this position are removed from the affected manifests. For example, assume a segment length of 2 seconds and a configured `timeshift` of 120 seconds (2 minutes). If the most recent segment is `segment_80.ts`, the manifest contains 60 segments, from `segment_21.ts` through `segment_80.ts`. Setting `offsetInSeconds` to `120` sets the target segment number to 60 (`targetSegmentNumber = offsetInSeconds / segmentLength`). All segments before `segment_60.ts` are removed. Each affected manifest then contains `segment_60.ts` through `segment_80.ts`.  *Note:* Do not set both `offsetInSeconds` and `residualPeriodInSeconds`. </span>
+<span class="sd">        Specifies an offset, in seconds, from the start of the live event. All segments before this position are removed from the affected manifests. For example, assume a segment length of 2 seconds and a configured `timeshift` of 120 seconds (2 minutes). If the most recent segment is `segment_80.ts`, the manifest contains 60 segments, from `segment_21.ts` through `segment_80.ts`. Setting `offsetInSeconds` to `120` sets the target segment number to 60 (`targetSegmentNumber = offsetInSeconds / segmentLength`). All segments before `segment_60.ts` are removed. Each affected manifest then contains `segment_60.ts` through `segment_80.ts`.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
 
 <span class="sd">        :return: The offset_in_seconds of this ResetLiveManifestTimeShift.</span>
 <span class="sd">        :rtype: float</span>
@@ -191,7 +205,7 @@
         <span class="c1"># type: (float) -&gt; None</span>
 <span class="w">        </span><span class="sd">"""Sets the offset_in_seconds of this ResetLiveManifestTimeShift.</span>
 
-<span class="sd">        Specifies an offset, in seconds, from the start of the live event. All segments before this position are removed from the affected manifests. For example, assume a segment length of 2 seconds and a configured `timeshift` of 120 seconds (2 minutes). If the most recent segment is `segment_80.ts`, the manifest contains 60 segments, from `segment_21.ts` through `segment_80.ts`. Setting `offsetInSeconds` to `120` sets the target segment number to 60 (`targetSegmentNumber = offsetInSeconds / segmentLength`). All segments before `segment_60.ts` are removed. Each affected manifest then contains `segment_60.ts` through `segment_80.ts`.  *Note:* Do not set both `offsetInSeconds` and `residualPeriodInSeconds`. </span>
+<span class="sd">        Specifies an offset, in seconds, from the start of the live event. All segments before this position are removed from the affected manifests. For example, assume a segment length of 2 seconds and a configured `timeshift` of 120 seconds (2 minutes). If the most recent segment is `segment_80.ts`, the manifest contains 60 segments, from `segment_21.ts` through `segment_80.ts`. Setting `offsetInSeconds` to `120` sets the target segment number to 60 (`targetSegmentNumber = offsetInSeconds / segmentLength`). All segments before `segment_60.ts` are removed. Each affected manifest then contains `segment_60.ts` through `segment_80.ts`.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
 
 <span class="sd">        :param offset_in_seconds: The offset_in_seconds of this ResetLiveManifestTimeShift.</span>
 <span class="sd">        :type: float</span>
@@ -202,6 +216,64 @@
                 <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"Invalid type for `offset_in_seconds`, type has to be `float`"</span><span class="p">)</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_offset_in_seconds</span> <span class="o">=</span> <span class="n">offset_in_seconds</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">cutoff_date_time</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># type: () -&gt; datetime</span>
+<span class="w">        </span><span class="sd">"""Gets the cutoff_date_time of this ResetLiveManifestTimeShift.</span>
+
+<span class="sd">        Specifies the cut position as a UTC timestamp, expressed in ISO 8601 format: YYYY-MM-DDThh:mm:ssZ. The timestamp refers to the `EXT-X-PROGRAM-DATE-TIME` values as written to the HLS playlists. All segments that start at or before this timestamp are removed from the affected manifests, so the first remaining segment is the first one that starts after it. To keep a segment that starts exactly at the timestamp, choose a value slightly before it. The cut is applied to all affected manifests, including DASH manifests and HLS manifests that do not contain `EXT-X-PROGRAM-DATE-TIME` tags. A timestamp in the future resets the manifests at the current live position. A timestamp before the start of the current time-shift window removes nothing. The request is rejected with a conflict error (HTTP 409) while the start time of the live stream is not yet known, e.g. shortly after the live encoding was started.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
+
+<span class="sd">        :return: The cutoff_date_time of this ResetLiveManifestTimeShift.</span>
+<span class="sd">        :rtype: datetime</span>
+<span class="sd">        """</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cutoff_date_time</span>
+
+    <span class="nd">@cutoff_date_time</span><span class="o">.</span><span class="n">setter</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">cutoff_date_time</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">cutoff_date_time</span><span class="p">):</span>
+        <span class="c1"># type: (datetime) -&gt; None</span>
+<span class="w">        </span><span class="sd">"""Sets the cutoff_date_time of this ResetLiveManifestTimeShift.</span>
+
+<span class="sd">        Specifies the cut position as a UTC timestamp, expressed in ISO 8601 format: YYYY-MM-DDThh:mm:ssZ. The timestamp refers to the `EXT-X-PROGRAM-DATE-TIME` values as written to the HLS playlists. All segments that start at or before this timestamp are removed from the affected manifests, so the first remaining segment is the first one that starts after it. To keep a segment that starts exactly at the timestamp, choose a value slightly before it. The cut is applied to all affected manifests, including DASH manifests and HLS manifests that do not contain `EXT-X-PROGRAM-DATE-TIME` tags. A timestamp in the future resets the manifests at the current live position. A timestamp before the start of the current time-shift window removes nothing. The request is rejected with a conflict error (HTTP 409) while the start time of the live stream is not yet known, e.g. shortly after the live encoding was started.  *Note:* `offsetInSeconds`, `residualPeriodInSeconds` and `cutoffDateTime` are mutually exclusive. A request that sets more than one of them is rejected with a bad request error (HTTP 400). </span>
+
+<span class="sd">        :param cutoff_date_time: The cutoff_date_time of this ResetLiveManifestTimeShift.</span>
+<span class="sd">        :type: datetime</span>
+<span class="sd">        """</span>
+
+        <span class="k">if</span> <span class="n">cutoff_date_time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">cutoff_date_time</span><span class="p">,</span> <span class="n">datetime</span><span class="p">):</span>
+                <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"Invalid type for `cutoff_date_time`, type has to be `datetime`"</span><span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">_cutoff_date_time</span> <span class="o">=</span> <span class="n">cutoff_date_time</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset_media_sequence</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># type: () -&gt; bool</span>
+<span class="w">        </span><span class="sd">"""Gets the reset_media_sequence of this ResetLiveManifestTimeShift.</span>
+
+<span class="sd">        If set to true, the `EXT-X-MEDIA-SEQUENCE` of all media playlists (video, audio, subtitles and I-frame) of the affected HLS manifests restarts at 0 after the removal. The first remaining segment gets media sequence number 0 and counting continues from there. Segment file names and URIs do not change. Each reset with this flag restarts the media sequence at 0. A later reset without this flag keeps counting from the restarted value. This only applies to HLS manifests. DASH manifests are reset as usual and ignore this flag.  *Note:* A decreasing media sequence number violates the HLS specification (RFC 8216), so players that already play the manifest may stall. Use this flag only before playback of the manifest starts. </span>
+
+<span class="sd">        :return: The reset_media_sequence of this ResetLiveManifestTimeShift.</span>
+<span class="sd">        :rtype: bool</span>
+<span class="sd">        """</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_reset_media_sequence</span>
+
+    <span class="nd">@reset_media_sequence</span><span class="o">.</span><span class="n">setter</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset_media_sequence</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">reset_media_sequence</span><span class="p">):</span>
+        <span class="c1"># type: (bool) -&gt; None</span>
+<span class="w">        </span><span class="sd">"""Sets the reset_media_sequence of this ResetLiveManifestTimeShift.</span>
+
+<span class="sd">        If set to true, the `EXT-X-MEDIA-SEQUENCE` of all media playlists (video, audio, subtitles and I-frame) of the affected HLS manifests restarts at 0 after the removal. The first remaining segment gets media sequence number 0 and counting continues from there. Segment file names and URIs do not change. Each reset with this flag restarts the media sequence at 0. A later reset without this flag keeps counting from the restarted value. This only applies to HLS manifests. DASH manifests are reset as usual and ignore this flag.  *Note:* A decreasing media sequence number violates the HLS specification (RFC 8216), so players that already play the manifest may stall. Use this flag only before playback of the manifest starts. </span>
+
+<span class="sd">        :param reset_media_sequence: The reset_media_sequence of this ResetLiveManifestTimeShift.</span>
+<span class="sd">        :type: bool</span>
+<span class="sd">        """</span>
+
+        <span class="k">if</span> <span class="n">reset_media_sequence</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">reset_media_sequence</span><span class="p">,</span> <span class="nb">bool</span><span class="p">):</span>
+                <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="s2">"Invalid type for `reset_media_sequence`, type has to be `bool`"</span><span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">_reset_media_sequence</span> <span class="o">=</span> <span class="n">reset_media_sequence</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">manifest_ids</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>

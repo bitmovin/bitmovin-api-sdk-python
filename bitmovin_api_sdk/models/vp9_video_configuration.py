@@ -15,6 +15,7 @@ from bitmovin_api_sdk.models.vp9_arnr_type import Vp9ArnrType
 from bitmovin_api_sdk.models.vp9_dynamic_range_format import Vp9DynamicRangeFormat
 from bitmovin_api_sdk.models.vp9_quality import Vp9Quality
 import pprint
+import re
 import six
 
 

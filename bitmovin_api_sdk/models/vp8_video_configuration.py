@@ -12,6 +12,7 @@ from bitmovin_api_sdk.models.vp8_arnr_type import Vp8ArnrType
 from bitmovin_api_sdk.models.vp8_noise_sensitivity import Vp8NoiseSensitivity
 from bitmovin_api_sdk.models.vp8_quality import Vp8Quality
 import pprint
+import re
 import six
 
 

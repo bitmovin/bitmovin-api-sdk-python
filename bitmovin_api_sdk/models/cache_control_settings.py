@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.cache_control_settings_dash import CacheControlSett
 from bitmovin_api_sdk.models.cache_control_settings_hls import CacheControlSettingsHls
 from bitmovin_api_sdk.models.cache_control_settings_segments import CacheControlSettingsSegments
 import pprint
+import re
 import six
 
 

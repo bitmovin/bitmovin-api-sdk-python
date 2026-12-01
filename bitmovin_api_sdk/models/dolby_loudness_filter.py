@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.dolby_loudness_content_form import DolbyLoudnessCon
 from bitmovin_api_sdk.models.dolby_loudness_dialogue_intelligence import DolbyLoudnessDialogueIntelligence
 from bitmovin_api_sdk.models.filter import Filter
 import pprint
+import re
 import six
 
 

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.output import Output
 from bitmovin_api_sdk.models.transfer_version import TransferVersion
 import pprint
+import re
 import six
 
 

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.live_standby_pool_status import LiveStandbyPoolStatus
 import pprint
+import re
 import six
 
 

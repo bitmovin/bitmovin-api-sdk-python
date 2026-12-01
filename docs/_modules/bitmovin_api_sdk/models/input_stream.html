@@ -83,6 +83,7 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.common.poscheck</span><span class="w"> </span><span class="kn">import</span> <span class="n">poscheck_model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.bitmovin_resource</span><span class="w"> </span><span class="kn">import</span> <span class="n">BitmovinResource</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pprint</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
 
 
 <div class="viewcode-block" id="InputStream">
@@ -102,7 +103,8 @@
         <span class="s1">'FILE'</span><span class="p">:</span> <span class="s1">'FileInputStream'</span><span class="p">,</span>
         <span class="s1">'DVB_SUBTITLE'</span><span class="p">:</span> <span class="s1">'DvbSubtitleInputStream'</span><span class="p">,</span>
         <span class="s1">'DOLBY_ATMOS'</span><span class="p">:</span> <span class="s1">'DolbyAtmosIngestInputStream'</span><span class="p">,</span>
-        <span class="s1">'DOLBY_VISION'</span><span class="p">:</span> <span class="s1">'DolbyVisionInputStream'</span>
+        <span class="s1">'DOLBY_VISION'</span><span class="p">:</span> <span class="s1">'DolbyVisionInputStream'</span><span class="p">,</span>
+        <span class="s1">'HDR10_PLUS'</span><span class="p">:</span> <span class="s1">'Hdr10PlusInputStream'</span>
     <span class="p">}</span>
 
 <div class="viewcode-block" id="InputStream.to_dict">

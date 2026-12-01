@@ -90,6 +90,7 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.account.organizations.tenants.tenants_api</span><span class="w"> </span><span class="kn">import</span> <span class="n">TenantsApi</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.account.organizations.invitations.invitations_api</span><span class="w"> </span><span class="kn">import</span> <span class="n">InvitationsApi</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.account.organizations.groups.groups_api</span><span class="w"> </span><span class="kn">import</span> <span class="n">GroupsApi</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.account.organizations.organization_list_query_params</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrganizationListQueryParams</span>
 
 
 <div class="viewcode-block" id="OrganizationsApi">
@@ -176,16 +177,19 @@
 
 <div class="viewcode-block" id="OrganizationsApi.list">
 <a class="viewcode-back" href="../../../../__modules/bitmovin_api_sdk.account.organizations.html#bitmovin_api_sdk.account.organizations.organizations_api.OrganizationsApi.list">[docs]</a>
-    <span class="k">def</span><span class="w"> </span><span class="nf">list</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
-        <span class="c1"># type: (dict) -&gt; Organization</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">list</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">query_params</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="c1"># type: (OrganizationListQueryParams, dict) -&gt; Organization</span>
 <span class="w">        </span><span class="sd">"""List Organizations</span>
 
+<span class="sd">        :param query_params: Query parameters</span>
+<span class="sd">        :type query_params: OrganizationListQueryParams</span>
 <span class="sd">        :return: List of organizations</span>
 <span class="sd">        :rtype: Organization</span>
 <span class="sd">        """</span>
 
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">api_client</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
             <span class="s1">'/account/organizations'</span><span class="p">,</span>
+            <span class="n">query_params</span><span class="o">=</span><span class="n">query_params</span><span class="p">,</span>
             <span class="n">pagination_response</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
             <span class="nb">type</span><span class="o">=</span><span class="n">Organization</span><span class="p">,</span>
             <span class="o">**</span><span class="n">kwargs</span>

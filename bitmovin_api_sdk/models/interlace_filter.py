@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.filter import Filter
 from bitmovin_api_sdk.models.interlace_mode import InterlaceMode
 from bitmovin_api_sdk.models.vertical_low_pass_filtering_mode import VerticalLowPassFilteringMode
 import pprint
+import re
 import six
 
 

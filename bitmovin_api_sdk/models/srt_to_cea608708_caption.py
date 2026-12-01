@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.caption_character_encoding import CaptionCharacterE
 from bitmovin_api_sdk.models.cea608_channel_type import Cea608ChannelType
 from bitmovin_api_sdk.models.input_path import InputPath
 import pprint
+import re
 import six
 
 

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.dolby_atmos_dialogue_intelligence import DolbyAtmosDialogueIntelligence
 from bitmovin_api_sdk.models.dolby_atmos_metering_mode import DolbyAtmosMeteringMode
 import pprint
+import re
 import six
 
 

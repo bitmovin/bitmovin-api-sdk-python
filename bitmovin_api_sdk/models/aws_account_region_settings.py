@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.aws_cloud_region import AwsCloudRegion
 from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 import pprint
+import re
 import six
 
 

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.streams_video_encoding_status import StreamsVideoEncodingStatus
 from bitmovin_api_sdk.models.streams_video_quality import StreamsVideoQuality
 import pprint
+import re
 import six
 
 

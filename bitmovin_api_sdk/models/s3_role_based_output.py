@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.external_id_mode import ExternalIdMode
 from bitmovin_api_sdk.models.output import Output
 from bitmovin_api_sdk.models.s3_signature_version import S3SignatureVersion
 import pprint
+import re
 import six
 
 

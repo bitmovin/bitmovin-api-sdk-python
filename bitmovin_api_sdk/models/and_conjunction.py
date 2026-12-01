@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.abstract_conjunction import AbstractConjunction
 import pprint
+import re
 
 
 class AndConjunction(AbstractConjunction):

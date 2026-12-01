@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.live_encoding_heartbeat_manifests import LiveEncodingHeartbeatManifests
 from bitmovin_api_sdk.models.live_encoding_heartbeat_segments import LiveEncodingHeartbeatSegments
 import pprint
+import re
 import six
 
 

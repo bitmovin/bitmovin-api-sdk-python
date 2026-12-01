@@ -25,6 +25,7 @@ from bitmovin_api_sdk.models.profile_h264 import ProfileH264
 from bitmovin_api_sdk.models.video_configuration import VideoConfiguration
 from bitmovin_api_sdk.models.weighted_prediction_p_frames import WeightedPredictionPFrames
 import pprint
+import re
 import six
 
 

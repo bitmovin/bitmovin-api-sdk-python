@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_response import BitmovinResponse
 from bitmovin_api_sdk.models.cloud_region import CloudRegion
 from bitmovin_api_sdk.models.static_ip_status import StaticIpStatus
 import pprint
+import re
 import six
 
 

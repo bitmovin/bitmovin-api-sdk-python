@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.smooth_manifest_default_version import SmoothManife
 from bitmovin_api_sdk.models.smooth_streaming_manifest import SmoothStreamingManifest
 from bitmovin_api_sdk.models.status import Status
 import pprint
+import re
 import six
 
 

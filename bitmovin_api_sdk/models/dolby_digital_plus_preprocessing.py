@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.dolby_digital_plus_lfe_low_pass_filter import Dolby
 from bitmovin_api_sdk.models.dolby_digital_plus_ninety_degree_phase_shift import DolbyDigitalPlusNinetyDegreePhaseShift
 from bitmovin_api_sdk.models.dolby_digital_plus_three_db_attenuation import DolbyDigitalPlusThreeDbAttenuation
 import pprint
+import re
 import six
 
 

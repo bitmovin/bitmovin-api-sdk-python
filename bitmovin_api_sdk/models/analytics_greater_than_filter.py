@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.analytics_abstract_filter import AnalyticsAbstractFilter
 from bitmovin_api_sdk.models.analytics_attribute import AnalyticsAttribute
 import pprint
+import re
 import six
 
 

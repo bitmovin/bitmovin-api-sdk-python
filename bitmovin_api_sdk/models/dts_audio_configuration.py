@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 from bitmovin_api_sdk.models.dts_mode import DtsMode
 import pprint
+import re
 import six
 
 

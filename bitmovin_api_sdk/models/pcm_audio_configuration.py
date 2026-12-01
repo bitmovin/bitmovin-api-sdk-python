@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.pcm_channel_layout import PcmChannelLayout
 from bitmovin_api_sdk.models.pcm_preset_configuration import PcmPresetConfiguration
 from bitmovin_api_sdk.models.pcm_sample_format import PcmSampleFormat
 import pprint
+import re
 import six
 
 

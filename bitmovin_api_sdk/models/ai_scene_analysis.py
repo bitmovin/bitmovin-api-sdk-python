@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.ai_scene_analysis_features import AiSceneAnalysisFeatures
 import pprint
+import re
 import six
 
 

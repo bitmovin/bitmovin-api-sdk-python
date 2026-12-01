@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.input import Input
 from bitmovin_api_sdk.models.s3_access_style import S3AccessStyle
 from bitmovin_api_sdk.models.s3_signature_version import S3SignatureVersion
 import pprint
+import re
 import six
 
 

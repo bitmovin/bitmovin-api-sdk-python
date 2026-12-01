@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.drm import Drm
 from bitmovin_api_sdk.models.speke_drm_provider import SpekeDrmProvider
 import pprint
+import re
 import six
 
 

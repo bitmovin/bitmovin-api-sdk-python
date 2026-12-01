@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.drm import Drm
 from bitmovin_api_sdk.models.play_ready_additional_information import PlayReadyAdditionalInformation
 from bitmovin_api_sdk.models.play_ready_encryption_method import PlayReadyEncryptionMethod
 import pprint
+import re
 import six
 
 

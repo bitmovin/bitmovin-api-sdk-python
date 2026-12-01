@@ -12,6 +12,7 @@ from bitmovin_api_sdk.models.live_auto_shutdown_configuration import LiveAutoShu
 from bitmovin_api_sdk.models.manifest_generator import ManifestGenerator
 from bitmovin_api_sdk.models.reupload_settings import ReuploadSettings
 import pprint
+import re
 import six
 
 

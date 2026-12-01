@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.cloud_region import CloudRegion
 from bitmovin_api_sdk.models.prewarmed_encoder_disk_size import PrewarmedEncoderDiskSize
 from bitmovin_api_sdk.models.prewarmed_encoder_pool_status import PrewarmedEncoderPoolStatus
 import pprint
+import re
 import six
 
 

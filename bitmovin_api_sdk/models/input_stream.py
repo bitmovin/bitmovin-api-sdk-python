@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 import pprint
+import re
 
 
 class InputStream(BitmovinResource):
@@ -22,7 +23,8 @@ class InputStream(BitmovinResource):
         'FILE': 'FileInputStream',
         'DVB_SUBTITLE': 'DvbSubtitleInputStream',
         'DOLBY_ATMOS': 'DolbyAtmosIngestInputStream',
-        'DOLBY_VISION': 'DolbyVisionInputStream'
+        'DOLBY_VISION': 'DolbyVisionInputStream',
+        'HDR10_PLUS': 'Hdr10PlusInputStream'
     }
 
     def to_dict(self):

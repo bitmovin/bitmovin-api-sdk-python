@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.fragmented_muxing_information import FragmentedMuxingInformation
 import pprint
+import re
 
 
 class Fmp4MuxingInformation(FragmentedMuxingInformation):

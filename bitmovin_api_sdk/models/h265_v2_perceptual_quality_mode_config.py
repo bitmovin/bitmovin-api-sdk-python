@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.h265_v2_perceptual_encoding_mode import H265V2Perce
 from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config import H265V2RateControlModeConfig
 from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config_type import H265V2RateControlModeConfigType
 import pprint
+import re
 import six
 
 

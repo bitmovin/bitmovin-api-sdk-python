@@ -12,6 +12,7 @@ from bitmovin_api_sdk.account.organizations.sub_organizations.sub_organizations_
 from bitmovin_api_sdk.account.organizations.tenants.tenants_api import TenantsApi
 from bitmovin_api_sdk.account.organizations.invitations.invitations_api import InvitationsApi
 from bitmovin_api_sdk.account.organizations.groups.groups_api import GroupsApi
+from bitmovin_api_sdk.account.organizations.organization_list_query_params import OrganizationListQueryParams
 
 
 class OrganizationsApi(BaseApi):
@@ -88,16 +89,19 @@ class OrganizationsApi(BaseApi):
             **kwargs
         )
 
-    def list(self, **kwargs):
-        # type: (dict) -> Organization
+    def list(self, query_params=None, **kwargs):
+        # type: (OrganizationListQueryParams, dict) -> Organization
         """List Organizations
 
+        :param query_params: Query parameters
+        :type query_params: OrganizationListQueryParams
         :return: List of organizations
         :rtype: Organization
         """
 
         return self.api_client.get(
             '/account/organizations',
+            query_params=query_params,
             pagination_response=True,
             type=Organization,
             **kwargs

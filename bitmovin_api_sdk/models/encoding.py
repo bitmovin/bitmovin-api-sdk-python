@@ -12,6 +12,7 @@ from bitmovin_api_sdk.models.infrastructure_settings import InfrastructureSettin
 from bitmovin_api_sdk.models.live_options_type import LiveOptionsType
 from bitmovin_api_sdk.models.status import Status
 import pprint
+import re
 import six
 
 

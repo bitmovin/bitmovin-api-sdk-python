@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.broadcast_ts_muxing_configuration import BroadcastT
 from bitmovin_api_sdk.models.muxing import Muxing
 from bitmovin_api_sdk.models.stream_conditions_mode import StreamConditionsMode
 import pprint
+import re
 import six
 
 

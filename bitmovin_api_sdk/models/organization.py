@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.organization_type import OrganizationType
 from bitmovin_api_sdk.models.signup_source import SignupSource
 import pprint
+import re
 import six
 
 

@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.ai_scene_analysis_automatic_ad_placement import AiS
 from bitmovin_api_sdk.models.ai_scene_analysis_output_language_codes import AiSceneAnalysisOutputLanguageCodes
 from bitmovin_api_sdk.models.ai_scene_analysis_regulatory_advisories import AiSceneAnalysisRegulatoryAdvisories
 import pprint
+import re
 import six
 
 

@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.dolby_digital_surround_mode import DolbyDigitalSurroundMode
 import pprint
+import re
 import six
 
 

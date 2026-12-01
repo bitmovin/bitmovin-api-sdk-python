@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.akamai_msl_version import AkamaiMslVersion
 from bitmovin_api_sdk.models.msl_publishing_authentication import MslPublishingAuthentication
 from bitmovin_api_sdk.models.output import Output
 import pprint
+import re
 import six
 
 

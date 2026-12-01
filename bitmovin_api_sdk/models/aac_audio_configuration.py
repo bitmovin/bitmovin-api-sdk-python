@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.aac_channel_layout import AacChannelLayout
 from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 import pprint
+import re
 import six
 
 

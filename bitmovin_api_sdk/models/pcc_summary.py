@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.pcc_hdr_summary import PccHdrSummary
 from bitmovin_api_sdk.models.pcc_overview import PccOverview
 import pprint
+import re
 import six
 
 

@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.aws_cloud_region import AwsCloudRegion
 from bitmovin_api_sdk.models.external_id_mode import ExternalIdMode
 from bitmovin_api_sdk.models.input import Input
 import pprint
+import re
 import six
 
 

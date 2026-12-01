@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.cloud_region import CloudRegion
 from bitmovin_api_sdk.models.egress_category import EgressCategory
 from bitmovin_api_sdk.models.output_type import OutputType
 import pprint
+import re
 import six
 
 

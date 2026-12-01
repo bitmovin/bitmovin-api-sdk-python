@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.dolby_digital_plus_dialogue_intelligence import Dol
 from bitmovin_api_sdk.models.dolby_digital_plus_loudness_control_mode import DolbyDigitalPlusLoudnessControlMode
 from bitmovin_api_sdk.models.dolby_digital_plus_loudness_control_regulation_type import DolbyDigitalPlusLoudnessControlRegulationType
 import pprint
+import re
 import six
 
 

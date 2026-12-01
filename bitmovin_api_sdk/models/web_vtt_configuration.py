@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.subtitle_configuration import SubtitleConfiguration
 from bitmovin_api_sdk.models.web_vtt_cue_identifier_policy import WebVttCueIdentifierPolicy
 from bitmovin_api_sdk.models.web_vtt_styling import WebVttStyling
 import pprint
+import re
 import six
 
 

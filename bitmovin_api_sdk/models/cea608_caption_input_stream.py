@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.cea608_channel_type import Cea608ChannelType
 from bitmovin_api_sdk.models.input_stream import InputStream
 import pprint
+import re
 import six
 
 

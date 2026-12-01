@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.id3_tag import Id3Tag
 from bitmovin_api_sdk.models.id3_tag_position_mode import Id3TagPositionMode
 import pprint
+import re
 import six
 
 

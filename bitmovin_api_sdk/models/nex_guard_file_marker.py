@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.nex_guard_watermarking_strength import NexGuardWatermarkingStrength
 from bitmovin_api_sdk.models.nex_guard_watermarking_type import NexGuardWatermarkingType
 import pprint
+import re
 import six
 
 

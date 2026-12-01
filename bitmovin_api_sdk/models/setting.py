@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.atmosphere import Atmosphere
 from bitmovin_api_sdk.models.location import Location
 import pprint
+import re
 import six
 
 

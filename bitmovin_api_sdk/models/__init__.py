@@ -11,6 +11,7 @@ from bitmovin_api_sdk.models.ac3_audio_configuration import Ac3AudioConfiguratio
 from bitmovin_api_sdk.models.ac3_channel_layout import Ac3ChannelLayout
 from bitmovin_api_sdk.models.accessibility import Accessibility
 from bitmovin_api_sdk.models.account_api_key import AccountApiKey
+from bitmovin_api_sdk.models.account_api_key_create_request import AccountApiKeyCreateRequest
 from bitmovin_api_sdk.models.account_information import AccountInformation
 from bitmovin_api_sdk.models.acl import Acl
 from bitmovin_api_sdk.models.acl_entry import AclEntry
@@ -480,6 +481,7 @@ from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config import H265V2RateC
 from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config_type import H265V2RateControlModeConfigType
 from bitmovin_api_sdk.models.h265_v2_video_configuration import H265V2VideoConfiguration
 from bitmovin_api_sdk.models.h265_video_configuration import H265VideoConfiguration
+from bitmovin_api_sdk.models.hdr10_plus_input_stream import Hdr10PlusInputStream
 from bitmovin_api_sdk.models.he_aac_v1_audio_configuration import HeAacV1AudioConfiguration
 from bitmovin_api_sdk.models.he_aac_v1_signaling import HeAacV1Signaling
 from bitmovin_api_sdk.models.he_aac_v2_audio_configuration import HeAacV2AudioConfiguration

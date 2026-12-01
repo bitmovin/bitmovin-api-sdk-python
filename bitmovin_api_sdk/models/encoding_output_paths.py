@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.encoding_output_paths_for_output import EncodingOutputPathsForOutput
 from bitmovin_api_sdk.models.output import Output
 import pprint
+import re
 import six
 
 

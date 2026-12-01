@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.input_stream import InputStream
 from bitmovin_api_sdk.models.stream_selection_mode import StreamSelectionMode
 import pprint
+import re
 import six
 
 

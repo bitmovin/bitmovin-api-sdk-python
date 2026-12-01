@@ -13,6 +13,7 @@ from bitmovin_api_sdk.models.pixel_format import PixelFormat
 from bitmovin_api_sdk.models.profile_h262 import ProfileH262
 from bitmovin_api_sdk.models.video_configuration import VideoConfiguration
 import pprint
+import re
 import six
 
 

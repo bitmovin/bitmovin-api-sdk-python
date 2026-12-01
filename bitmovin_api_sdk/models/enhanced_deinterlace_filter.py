@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.enhanced_deinterlace_mode import EnhancedDeinterlac
 from bitmovin_api_sdk.models.enhanced_deinterlace_parity import EnhancedDeinterlaceParity
 from bitmovin_api_sdk.models.filter import Filter
 import pprint
+import re
 import six
 
 

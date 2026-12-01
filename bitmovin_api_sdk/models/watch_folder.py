@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.watch_folder_input import WatchFolderInput
 from bitmovin_api_sdk.models.watch_folder_status import WatchFolderStatus
 import pprint
+import re
 import six
 
 

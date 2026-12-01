@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.dolby_vision_metadata_source import DolbyVisionMetadataSource
 from bitmovin_api_sdk.models.dolby_vision_profile import DolbyVisionProfile
 import pprint
+import re
 import six
 
 

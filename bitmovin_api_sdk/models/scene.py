@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.content import Content
 from bitmovin_api_sdk.models.iab_taxonomy import IABTaxonomy
 from bitmovin_api_sdk.models.scene_type import SceneType
 import pprint
+import re
 import six
 
 

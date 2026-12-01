@@ -9,6 +9,7 @@ from bitmovin_api_sdk.models.srt_statistic_recv import SrtStatisticRecv
 from bitmovin_api_sdk.models.srt_statistic_send import SrtStatisticSend
 from bitmovin_api_sdk.models.srt_statistic_window import SrtStatisticWindow
 import pprint
+import re
 import six
 
 

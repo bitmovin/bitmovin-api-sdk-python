@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.analytics_interval import AnalyticsInterval
 from bitmovin_api_sdk.models.analytics_query_timeframe import AnalyticsQueryTimeframe
 import pprint
+import re
 import six
 
 

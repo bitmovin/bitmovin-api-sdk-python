@@ -13,6 +13,7 @@ from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config import H265V2RateC
 from bitmovin_api_sdk.models.pixel_format import PixelFormat
 from bitmovin_api_sdk.models.video_configuration import VideoConfiguration
 import pprint
+import re
 import six
 
 

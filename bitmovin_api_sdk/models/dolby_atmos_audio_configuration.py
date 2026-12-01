@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 from bitmovin_api_sdk.models.dolby_atmos_loudness_control import DolbyAtmosLoudnessControl
 from bitmovin_api_sdk.models.dolby_atmos_preprocessing import DolbyAtmosPreprocessing
 import pprint
+import re
 import six
 
 

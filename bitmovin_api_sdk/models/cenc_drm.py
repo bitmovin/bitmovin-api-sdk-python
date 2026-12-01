@@ -11,6 +11,7 @@ from bitmovin_api_sdk.models.drm import Drm
 from bitmovin_api_sdk.models.encryption_mode import EncryptionMode
 from bitmovin_api_sdk.models.iv_size import IvSize
 import pprint
+import re
 import six
 
 

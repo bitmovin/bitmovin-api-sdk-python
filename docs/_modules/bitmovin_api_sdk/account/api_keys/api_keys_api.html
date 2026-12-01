@@ -83,6 +83,7 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.common</span><span class="w"> </span><span class="kn">import</span> <span class="n">BaseApi</span><span class="p">,</span> <span class="n">BitmovinApiLoggerBase</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.common.poscheck</span><span class="w"> </span><span class="kn">import</span> <span class="n">poscheck_except</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.account_api_key</span><span class="w"> </span><span class="kn">import</span> <span class="n">AccountApiKey</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.account_api_key_create_request</span><span class="w"> </span><span class="kn">import</span> <span class="n">AccountApiKeyCreateRequest</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.bitmovin_response</span><span class="w"> </span><span class="kn">import</span> <span class="n">BitmovinResponse</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.response_envelope</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResponseEnvelope</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">bitmovin_api_sdk.models.response_error</span><span class="w"> </span><span class="kn">import</span> <span class="n">ResponseError</span>
@@ -104,16 +105,19 @@
 
 <div class="viewcode-block" id="ApiKeysApi.create">
 <a class="viewcode-back" href="../../../../__modules/bitmovin_api_sdk.account.api_keys.html#bitmovin_api_sdk.account.api_keys.api_keys_api.ApiKeysApi.create">[docs]</a>
-    <span class="k">def</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
-        <span class="c1"># type: (dict) -&gt; AccountApiKey</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">create</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">account_api_key_create_request</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="c1"># type: (AccountApiKeyCreateRequest, dict) -&gt; AccountApiKey</span>
 <span class="w">        </span><span class="sd">"""Create Api Key</span>
 
+<span class="sd">        :param account_api_key_create_request: Optional API key properties. Omitting the body or sending an empty object creates an API key without a name.</span>
+<span class="sd">        :type account_api_key_create_request: AccountApiKeyCreateRequest</span>
 <span class="sd">        :return: Api Key</span>
 <span class="sd">        :rtype: AccountApiKey</span>
 <span class="sd">        """</span>
 
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">api_client</span><span class="o">.</span><span class="n">post</span><span class="p">(</span>
             <span class="s1">'/account/api-keys'</span><span class="p">,</span>
+            <span class="n">account_api_key_create_request</span><span class="p">,</span>
             <span class="nb">type</span><span class="o">=</span><span class="n">AccountApiKey</span><span class="p">,</span>
             <span class="o">**</span><span class="n">kwargs</span>
         <span class="p">)</span></div>

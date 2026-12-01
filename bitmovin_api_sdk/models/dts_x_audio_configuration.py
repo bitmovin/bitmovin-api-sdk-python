@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 from bitmovin_api_sdk.models.dts_x_channel_layout import DtsXChannelLayout
 from bitmovin_api_sdk.models.ott_loudness_mode import OttLoudnessMode
 import pprint
+import re
 import six
 
 

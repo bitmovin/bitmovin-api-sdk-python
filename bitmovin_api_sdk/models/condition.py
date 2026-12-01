@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.abstract_condition import AbstractCondition
 from bitmovin_api_sdk.models.condition_operator import ConditionOperator
 import pprint
+import re
 import six
 
 

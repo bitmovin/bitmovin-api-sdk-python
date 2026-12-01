@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.dash_scte35_event_stream_signalling import DashScte35EventStreamSignalling
 from bitmovin_api_sdk.models.dash_scte35_period_option import DashScte35PeriodOption
 import pprint
+import re
 import six
 
 

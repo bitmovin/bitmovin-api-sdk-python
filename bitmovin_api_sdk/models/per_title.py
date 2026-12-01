@@ -9,6 +9,7 @@ from bitmovin_api_sdk.models.h265_per_title_configuration import H265PerTitleCon
 from bitmovin_api_sdk.models.h265_v2_per_title_configuration import H265V2PerTitleConfiguration
 from bitmovin_api_sdk.models.vp9_per_title_configuration import Vp9PerTitleConfiguration
 import pprint
+import re
 import six
 
 

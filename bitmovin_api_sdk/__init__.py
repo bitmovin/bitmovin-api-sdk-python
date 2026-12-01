@@ -12,7 +12,7 @@ from bitmovin_api_sdk.account.information.information_api import InformationApi
 from bitmovin_api_sdk.account.api_keys.api_keys_api import ApiKeysApi
 
 from bitmovin_api_sdk.account.organizations.organizations_api import OrganizationsApi
-
+from bitmovin_api_sdk.account.organizations.organizations_api import OrganizationListQueryParams
 from bitmovin_api_sdk.account.organizations.sub_organizations.sub_organizations_api import SubOrganizationsApi
 from bitmovin_api_sdk.account.organizations.sub_organizations.sub_organizations_api import OrganizationListQueryParams
 from bitmovin_api_sdk.account.organizations.tenants.tenants_api import TenantsApi
@@ -515,6 +515,8 @@ from bitmovin_api_sdk.encoding.encodings.input_streams.dolby_atmos.dolby_atmos_a
 from bitmovin_api_sdk.encoding.encodings.input_streams.dolby_atmos.dolby_atmos_api import DolbyAtmosIngestInputStreamListQueryParams
 from bitmovin_api_sdk.encoding.encodings.input_streams.dolby_vision.dolby_vision_api import DolbyVisionApi
 from bitmovin_api_sdk.encoding.encodings.input_streams.dolby_vision.dolby_vision_api import DolbyVisionInputStreamListQueryParams
+from bitmovin_api_sdk.encoding.encodings.input_streams.hdr10_plus.hdr10_plus_api import Hdr10PlusApi
+from bitmovin_api_sdk.encoding.encodings.input_streams.hdr10_plus.hdr10_plus_api import Hdr10PlusInputStreamListQueryParams
 from bitmovin_api_sdk.encoding.encodings.live.reset_live_manifest_timeshift.reset_live_manifest_timeshift_api import ResetLiveManifestTimeshiftApi
 
 from bitmovin_api_sdk.encoding.encodings.live.update_autoshutdown_config.update_autoshutdown_config_api import UpdateAutoshutdownConfigApi
@@ -1126,6 +1128,7 @@ from bitmovin_api_sdk.models.ac3_audio_configuration import Ac3AudioConfiguratio
 from bitmovin_api_sdk.models.ac3_channel_layout import Ac3ChannelLayout
 from bitmovin_api_sdk.models.accessibility import Accessibility
 from bitmovin_api_sdk.models.account_api_key import AccountApiKey
+from bitmovin_api_sdk.models.account_api_key_create_request import AccountApiKeyCreateRequest
 from bitmovin_api_sdk.models.account_information import AccountInformation
 from bitmovin_api_sdk.models.acl import Acl
 from bitmovin_api_sdk.models.acl_entry import AclEntry
@@ -1595,6 +1598,7 @@ from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config import H265V2RateC
 from bitmovin_api_sdk.models.h265_v2_rate_control_mode_config_type import H265V2RateControlModeConfigType
 from bitmovin_api_sdk.models.h265_v2_video_configuration import H265V2VideoConfiguration
 from bitmovin_api_sdk.models.h265_video_configuration import H265VideoConfiguration
+from bitmovin_api_sdk.models.hdr10_plus_input_stream import Hdr10PlusInputStream
 from bitmovin_api_sdk.models.he_aac_v1_audio_configuration import HeAacV1AudioConfiguration
 from bitmovin_api_sdk.models.he_aac_v1_signaling import HeAacV1Signaling
 from bitmovin_api_sdk.models.he_aac_v2_audio_configuration import HeAacV2AudioConfiguration
@@ -2086,4 +2090,4 @@ from bitmovin_api_sdk.models.xml_namespace import XmlNamespace
 from bitmovin_api_sdk.models.zixi_input import ZixiInput
 
 
-__version__ = "1.288.0"
+__version__ = "1.290.1"

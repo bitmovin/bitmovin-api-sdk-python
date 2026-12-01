@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.clock_synchronization_mode import ClockSynchronizationMode
 from bitmovin_api_sdk.models.live_encoding_event_name import LiveEncodingEventName
 import pprint
+import re
 import six
 
 

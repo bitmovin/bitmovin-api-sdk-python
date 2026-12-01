@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.credits import Credits
 from bitmovin_api_sdk.models.metadata import Metadata
 import pprint
+import re
 import six
 
 

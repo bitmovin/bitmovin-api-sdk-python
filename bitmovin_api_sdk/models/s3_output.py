@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.output import Output
 from bitmovin_api_sdk.models.s3_signature_version import S3SignatureVersion
 from bitmovin_api_sdk.models.s3_storage_class import S3StorageClass
 import pprint
+import re
 import six
 
 

@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.subtitle_configuration import SubtitleConfiguration
 import pprint
+import re
 
 
 class DvbSubtitleConfiguration(SubtitleConfiguration):

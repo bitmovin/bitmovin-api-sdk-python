@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.codec_configuration import CodecConfiguration
 from bitmovin_api_sdk.models.pixel_format import PixelFormat
 import pprint
+import re
 import six
 
 

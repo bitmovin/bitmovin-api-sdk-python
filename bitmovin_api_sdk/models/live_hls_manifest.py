@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.hls_manifest_ad_marker_settings import HlsManifestAdMarkerSettings
 from bitmovin_api_sdk.models.program_date_time_settings import ProgramDateTimeSettings
 import pprint
+import re
 import six
 
 

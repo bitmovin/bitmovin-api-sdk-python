@@ -12,6 +12,7 @@ from bitmovin_api_sdk.models.stream_metadata import StreamMetadata
 from bitmovin_api_sdk.models.stream_mode import StreamMode
 from bitmovin_api_sdk.models.stream_per_title_settings import StreamPerTitleSettings
 import pprint
+import re
 import six
 
 

@@ -11,6 +11,7 @@ from bitmovin_api_sdk.models.streams_trimming_status import StreamsTrimmingStatu
 from bitmovin_api_sdk.models.streams_type import StreamsType
 from bitmovin_api_sdk.models.streams_video_status import StreamsVideoStatus
 import pprint
+import re
 import six
 
 

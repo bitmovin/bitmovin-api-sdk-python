@@ -68,6 +68,14 @@ bitmovin\_api\_sdk.models.account\_api\_key module
    :show-inheritance:
    :undoc-members:
 
+bitmovin\_api\_sdk.models.account\_api\_key\_create\_request module
+-------------------------------------------------------------------
+
+.. automodule:: bitmovin_api_sdk.models.account_api_key_create_request
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
 bitmovin\_api\_sdk.models.account\_information module
 -----------------------------------------------------
 
@@ -3816,6 +3824,14 @@ bitmovin\_api\_sdk.models.h265\_video\_configuration module
 -----------------------------------------------------------
 
 .. automodule:: bitmovin_api_sdk.models.h265_video_configuration
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+bitmovin\_api\_sdk.models.hdr10\_plus\_input\_stream module
+-----------------------------------------------------------
+
+.. automodule:: bitmovin_api_sdk.models.hdr10_plus_input_stream
    :members:
    :show-inheritance:
    :undoc-members:

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.message import Message
 from bitmovin_api_sdk.models.status import Status
 import pprint
+import re
 import six
 
 

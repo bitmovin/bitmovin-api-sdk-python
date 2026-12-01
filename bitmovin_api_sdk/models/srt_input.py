@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.backup_srt_inputs import BackupSrtInputs
 from bitmovin_api_sdk.models.input import Input
 from bitmovin_api_sdk.models.srt_mode import SrtMode
 import pprint
+import re
 import six
 
 

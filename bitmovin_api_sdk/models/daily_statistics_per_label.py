@@ -5,6 +5,7 @@ from datetime import date
 from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 import pprint
+import re
 import six
 
 

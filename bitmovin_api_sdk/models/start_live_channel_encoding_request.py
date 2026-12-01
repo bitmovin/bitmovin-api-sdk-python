@@ -13,6 +13,7 @@ from bitmovin_api_sdk.models.manifest_generator import ManifestGenerator
 from bitmovin_api_sdk.models.reupload_settings import ReuploadSettings
 from bitmovin_api_sdk.models.start_live_encoding_request import StartLiveEncodingRequest
 import pprint
+import re
 
 
 class StartLiveChannelEncodingRequest(StartLiveEncodingRequest):

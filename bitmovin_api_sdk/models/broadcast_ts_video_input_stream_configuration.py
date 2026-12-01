@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.broadcast_ts_input_stream_configuration import BroadcastTsInputStreamConfiguration
 from bitmovin_api_sdk.models.rai_unit import RaiUnit
 import pprint
+import re
 import six
 
 

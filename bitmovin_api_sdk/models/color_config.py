@@ -13,6 +13,7 @@ from bitmovin_api_sdk.models.input_color_range import InputColorRange
 from bitmovin_api_sdk.models.input_color_space import InputColorSpace
 from bitmovin_api_sdk.models.input_color_transfer import InputColorTransfer
 import pprint
+import re
 import six
 
 

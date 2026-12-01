@@ -5,6 +5,7 @@ from six import string_types, iteritems
 from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.ts_stream_configuration import TsStreamConfiguration
 import pprint
+import re
 
 
 class TsVideoStreamConfiguration(TsStreamConfiguration):

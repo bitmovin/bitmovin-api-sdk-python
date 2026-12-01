@@ -11,6 +11,7 @@ from bitmovin_api_sdk.models.dash_profile import DashProfile
 from bitmovin_api_sdk.models.manifest_type import ManifestType
 from bitmovin_api_sdk.models.status import Status
 import pprint
+import re
 import six
 
 

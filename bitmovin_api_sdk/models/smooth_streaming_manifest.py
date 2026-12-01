@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.manifest import Manifest
 from bitmovin_api_sdk.models.manifest_type import ManifestType
 from bitmovin_api_sdk.models.status import Status
 import pprint
+import re
 import six
 
 

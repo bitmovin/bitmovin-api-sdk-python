@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.convert_scc_caption_web_vtt_settings import Convert
 from bitmovin_api_sdk.models.input_path import InputPath
 from bitmovin_api_sdk.models.stream_caption_output_format import StreamCaptionOutputFormat
 import pprint
+import re
 import six
 
 

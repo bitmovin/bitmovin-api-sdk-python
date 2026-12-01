@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.dash_mp4_representation import DashMp4Representation
 from bitmovin_api_sdk.models.dash_on_demand_representation_type import DashOnDemandRepresentationType
 import pprint
+import re
 import six
 
 

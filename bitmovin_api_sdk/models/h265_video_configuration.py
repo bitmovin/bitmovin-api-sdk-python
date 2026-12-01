@@ -31,6 +31,7 @@ from bitmovin_api_sdk.models.tu_intra_depth import TuIntraDepth
 from bitmovin_api_sdk.models.video_configuration import VideoConfiguration
 from bitmovin_api_sdk.models.video_format import VideoFormat
 import pprint
+import re
 import six
 
 

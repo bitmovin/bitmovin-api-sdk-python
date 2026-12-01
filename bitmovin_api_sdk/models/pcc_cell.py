@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.pcc_picture import PccPicture
 from bitmovin_api_sdk.models.pcc_verdict import PccVerdict
 import pprint
+import re
 import six
 
 

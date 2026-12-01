@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.audio_volume_format import AudioVolumeFormat
 from bitmovin_api_sdk.models.audio_volume_unit import AudioVolumeUnit
 from bitmovin_api_sdk.models.filter import Filter
 import pprint
+import re
 import six
 
 

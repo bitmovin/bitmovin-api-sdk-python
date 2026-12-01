@@ -3,3 +3,4 @@ from bitmovin_api_sdk.account.organizations.sub_organizations.sub_organizations_
 from bitmovin_api_sdk.account.organizations.tenants.tenants_api import TenantsApi
 from bitmovin_api_sdk.account.organizations.invitations.invitations_api import InvitationsApi
 from bitmovin_api_sdk.account.organizations.groups.groups_api import GroupsApi
+from bitmovin_api_sdk.account.organizations.organization_list_query_params import OrganizationListQueryParams

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.agent_chat_attachments_data import AgentChatAttachmentsData
 from bitmovin_api_sdk.models.agent_chat_message_part import AgentChatMessagePart
 import pprint
+import re
 import six
 
 

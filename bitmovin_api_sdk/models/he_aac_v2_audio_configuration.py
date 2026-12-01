@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.aac_channel_layout import AacChannelLayout
 from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 from bitmovin_api_sdk.models.he_aac_v2_signaling import HeAacV2Signaling
 import pprint
+import re
 import six
 
 

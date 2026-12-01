@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.aes_encryption_method import AesEncryptionMethod
 from bitmovin_api_sdk.models.drm import Drm
 import pprint
+import re
 import six
 
 

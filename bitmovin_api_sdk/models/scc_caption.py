@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.input_path import InputPath
 from bitmovin_api_sdk.models.smpte_timecode_flavor import SmpteTimecodeFlavor
 import pprint
+import re
 import six
 
 

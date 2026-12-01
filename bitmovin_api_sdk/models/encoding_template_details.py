@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.encoding_template_response import EncodingTemplateResponse
 from bitmovin_api_sdk.models.encoding_template_type import EncodingTemplateType
 import pprint
+import re
 import six
 
 

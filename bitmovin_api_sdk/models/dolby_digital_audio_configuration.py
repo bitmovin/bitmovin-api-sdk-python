@@ -11,6 +11,7 @@ from bitmovin_api_sdk.models.dolby_digital_evolution_framework_control import Do
 from bitmovin_api_sdk.models.dolby_digital_loudness_control import DolbyDigitalLoudnessControl
 from bitmovin_api_sdk.models.dolby_digital_preprocessing import DolbyDigitalPreprocessing
 import pprint
+import re
 import six
 
 

@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.advisory_category import AdvisoryCategory
 from bitmovin_api_sdk.models.advisory_confidence import AdvisoryConfidence
 import pprint
+import re
 import six
 
 

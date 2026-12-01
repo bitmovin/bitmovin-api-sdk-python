@@ -8,6 +8,7 @@ from bitmovin_api_sdk.models.fragmented_mp4_muxing_manifest_type import Fragment
 from bitmovin_api_sdk.models.muxing import Muxing
 from bitmovin_api_sdk.models.stream_conditions_mode import StreamConditionsMode
 import pprint
+import re
 import six
 
 

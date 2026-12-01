@@ -9,6 +9,7 @@ from bitmovin_api_sdk.models.display_aspect_ratio import DisplayAspectRatio
 from bitmovin_api_sdk.models.encoding_mode import EncodingMode
 from bitmovin_api_sdk.models.pixel_format import PixelFormat
 import pprint
+import re
 import six
 
 

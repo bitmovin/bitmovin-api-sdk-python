@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.ad_markers_source import AdMarkersSource
 from bitmovin_api_sdk.models.input import Input
 import pprint
+import re
 import six
 
 

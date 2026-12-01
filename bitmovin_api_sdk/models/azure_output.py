@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.azure_service_principal import AzureServicePrincipal
 from bitmovin_api_sdk.models.output import Output
 import pprint
+import re
 import six
 
 

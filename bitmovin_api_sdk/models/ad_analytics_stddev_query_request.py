@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.ad_analytics_attribute import AdAnalyticsAttribute
 from bitmovin_api_sdk.models.ad_analytics_query_request import AdAnalyticsQueryRequest
 from bitmovin_api_sdk.models.analytics_interval import AnalyticsInterval
 import pprint
+import re
 
 
 class AdAnalyticsStddevQueryRequest(AdAnalyticsQueryRequest):

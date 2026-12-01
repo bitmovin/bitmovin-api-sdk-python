@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.dolby_digital_center_mix_level import DolbyDigitalC
 from bitmovin_api_sdk.models.dolby_digital_downmixing_preferred_mode import DolbyDigitalDownmixingPreferredMode
 from bitmovin_api_sdk.models.dolby_digital_surround_mix_level import DolbyDigitalSurroundMixLevel
 import pprint
+import re
 import six
 
 

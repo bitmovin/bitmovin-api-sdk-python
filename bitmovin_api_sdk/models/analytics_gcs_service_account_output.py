@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.analytics_output import AnalyticsOutput
 from bitmovin_api_sdk.models.google_cloud_region import GoogleCloudRegion
 import pprint
+import re
 import six
 
 

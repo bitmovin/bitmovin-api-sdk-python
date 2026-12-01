@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.muxing import Muxing
 from bitmovin_api_sdk.models.stream_conditions_mode import StreamConditionsMode
 from bitmovin_api_sdk.models.ts_muxing_configuration import TsMuxingConfiguration
 import pprint
+import re
 import six
 
 

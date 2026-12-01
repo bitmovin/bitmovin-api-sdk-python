@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.analytics_attribute import AnalyticsAttribute
 from bitmovin_api_sdk.models.analytics_interval import AnalyticsInterval
 from bitmovin_api_sdk.models.analytics_query_request import AnalyticsQueryRequest
 import pprint
+import re
 
 
 class AnalyticsMedianQueryRequest(AnalyticsQueryRequest):

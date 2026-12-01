@@ -13,6 +13,7 @@ Subpackages
    bitmovin_api_sdk.encoding.encodings.input_streams.dolby_atmos
    bitmovin_api_sdk.encoding.encodings.input_streams.dolby_vision
    bitmovin_api_sdk.encoding.encodings.input_streams.file
+   bitmovin_api_sdk.encoding.encodings.input_streams.hdr10_plus
    bitmovin_api_sdk.encoding.encodings.input_streams.ingest
    bitmovin_api_sdk.encoding.encodings.input_streams.sidecar
    bitmovin_api_sdk.encoding.encodings.input_streams.subtitles

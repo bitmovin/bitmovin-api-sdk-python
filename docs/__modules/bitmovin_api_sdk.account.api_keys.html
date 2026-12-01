@@ -113,14 +113,17 @@
 <dd><p>Bases: <a class="reference internal" href="bitmovin_api_sdk.common.html#bitmovin_api_sdk.common.base_api.BaseApi" title="bitmovin_api_sdk.common.base_api.BaseApi"><code class="xref py py-class docutils literal notranslate"><span class="pre">BaseApi</span></code></a></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="bitmovin_api_sdk.account.api_keys.api_keys_api.ApiKeysApi.create">
-<span class="sig-name descname"><span class="pre">create</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/bitmovin_api_sdk/account/api_keys/api_keys_api.html#ApiKeysApi.create"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bitmovin_api_sdk.account.api_keys.api_keys_api.ApiKeysApi.create" title="Link to this definition"></a></dt>
+<span class="sig-name descname"><span class="pre">create</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">account_api_key_create_request</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/bitmovin_api_sdk/account/api_keys/api_keys_api.html#ApiKeysApi.create"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bitmovin_api_sdk.account.api_keys.api_keys_api.ApiKeysApi.create" title="Link to this definition"></a></dt>
 <dd><p>Create Api Key</p>
 <dl class="field-list simple">
-<dt class="field-odd">Returns<span class="colon">:</span></dt>
-<dd class="field-odd"><p>Api Key</p>
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>account_api_key_create_request</strong> (<a class="reference internal" href="bitmovin_api_sdk.models.html#bitmovin_api_sdk.models.account_api_key_create_request.AccountApiKeyCreateRequest" title="bitmovin_api_sdk.models.account_api_key_create_request.AccountApiKeyCreateRequest"><em>AccountApiKeyCreateRequest</em></a>) – Optional API key properties. Omitting the body or sending an empty object creates an API key without a name.</p>
 </dd>
-<dt class="field-even">Return type<span class="colon">:</span></dt>
-<dd class="field-even"><p><a class="reference internal" href="bitmovin_api_sdk.models.html#bitmovin_api_sdk.models.account_api_key.AccountApiKey" title="bitmovin_api_sdk.models.account_api_key.AccountApiKey">AccountApiKey</a></p>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Api Key</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="bitmovin_api_sdk.models.html#bitmovin_api_sdk.models.account_api_key.AccountApiKey" title="bitmovin_api_sdk.models.account_api_key.AccountApiKey">AccountApiKey</a></p>
 </dd>
 </dl>
 </dd></dl>

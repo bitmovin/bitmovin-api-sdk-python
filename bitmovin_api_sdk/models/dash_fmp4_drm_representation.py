@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.dash_fmp4_representation import DashFmp4Representat
 from bitmovin_api_sdk.models.dash_representation_type import DashRepresentationType
 from bitmovin_api_sdk.models.dash_representation_type_mode import DashRepresentationTypeMode
 import pprint
+import re
 import six
 
 

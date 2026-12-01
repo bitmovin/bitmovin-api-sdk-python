@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.input_factor_bitrate import InputFactorBitrate
 from bitmovin_api_sdk.models.input_factor_codec import InputFactorCodec
 import pprint
+import re
 import six
 
 

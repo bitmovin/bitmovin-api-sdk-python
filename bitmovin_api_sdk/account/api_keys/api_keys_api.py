@@ -5,6 +5,7 @@ from __future__ import absolute_import
 from bitmovin_api_sdk.common import BaseApi, BitmovinApiLoggerBase
 from bitmovin_api_sdk.common.poscheck import poscheck_except
 from bitmovin_api_sdk.models.account_api_key import AccountApiKey
+from bitmovin_api_sdk.models.account_api_key_create_request import AccountApiKeyCreateRequest
 from bitmovin_api_sdk.models.bitmovin_response import BitmovinResponse
 from bitmovin_api_sdk.models.response_envelope import ResponseEnvelope
 from bitmovin_api_sdk.models.response_error import ResponseError
@@ -22,16 +23,19 @@ class ApiKeysApi(BaseApi):
             logger=logger
         )
 
-    def create(self, **kwargs):
-        # type: (dict) -> AccountApiKey
+    def create(self, account_api_key_create_request=None, **kwargs):
+        # type: (AccountApiKeyCreateRequest, dict) -> AccountApiKey
         """Create Api Key
 
+        :param account_api_key_create_request: Optional API key properties. Omitting the body or sending an empty object creates an API key without a name.
+        :type account_api_key_create_request: AccountApiKeyCreateRequest
         :return: Api Key
         :rtype: AccountApiKey
         """
 
         return self.api_client.post(
             '/account/api-keys',
+            account_api_key_create_request,
             type=AccountApiKey,
             **kwargs
         )

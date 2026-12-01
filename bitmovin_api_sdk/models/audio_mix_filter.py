@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.audio_mix_channel_layout import AudioMixChannelLayout
 from bitmovin_api_sdk.models.filter import Filter
 import pprint
+import re
 import six
 
 

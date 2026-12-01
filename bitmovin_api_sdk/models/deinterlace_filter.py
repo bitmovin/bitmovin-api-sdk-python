@@ -9,6 +9,7 @@ from bitmovin_api_sdk.models.deinterlace_mode import DeinterlaceMode
 from bitmovin_api_sdk.models.filter import Filter
 from bitmovin_api_sdk.models.picture_field_parity import PictureFieldParity
 import pprint
+import re
 import six
 
 

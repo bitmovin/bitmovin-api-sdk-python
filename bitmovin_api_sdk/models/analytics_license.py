@@ -7,6 +7,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.analytics_license_custom_data_field_labels import AnalyticsLicenseCustomDataFieldLabels
 from bitmovin_api_sdk.models.analytics_license_features import AnalyticsLicenseFeatures
 import pprint
+import re
 import six
 
 

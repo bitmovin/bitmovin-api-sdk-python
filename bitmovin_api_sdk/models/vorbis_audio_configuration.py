@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.audio_configuration import AudioConfiguration
 from bitmovin_api_sdk.models.vorbis_channel_layout import VorbisChannelLayout
 import pprint
+import re
 import six
 
 

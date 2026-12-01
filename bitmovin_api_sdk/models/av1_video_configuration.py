@@ -14,6 +14,7 @@ from bitmovin_api_sdk.models.level_av1 import LevelAv1
 from bitmovin_api_sdk.models.pixel_format import PixelFormat
 from bitmovin_api_sdk.models.video_configuration import VideoConfiguration
 import pprint
+import re
 import six
 
 

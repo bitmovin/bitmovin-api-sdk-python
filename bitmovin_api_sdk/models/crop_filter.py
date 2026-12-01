@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.filter import Filter
 from bitmovin_api_sdk.models.position_unit import PositionUnit
 import pprint
+import re
 import six
 
 

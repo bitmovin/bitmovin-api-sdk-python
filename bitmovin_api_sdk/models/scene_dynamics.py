@@ -6,6 +6,7 @@ from bitmovin_api_sdk.common.poscheck import poscheck_model
 from bitmovin_api_sdk.models.scene_pacing import ScenePacing
 from bitmovin_api_sdk.models.scene_tension import SceneTension
 import pprint
+import re
 import six
 
 

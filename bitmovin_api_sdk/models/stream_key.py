@@ -7,6 +7,7 @@ from bitmovin_api_sdk.models.bitmovin_resource import BitmovinResource
 from bitmovin_api_sdk.models.stream_key_status import StreamKeyStatus
 from bitmovin_api_sdk.models.stream_key_type import StreamKeyType
 import pprint
+import re
 import six
 
 
